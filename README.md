@@ -2,6 +2,10 @@
 
 A Nagram XF plugin that draws an outline in your accent color around the open topic in the topic tabs of a forum, like the Media, Files and Links switch on a profile. The tab keeps its normal light fill; the outline is drawn by the open tab itself, so a tab with a blue label always has its outline.
 
+## Now part of Topics
+
+Since 12-10-2026 this plugin lives inside the **Topics** plugin in Nagram XF, with its own on and off switch in that plugin's settings. Every setting carried over.
+
 ## Install
 
 1. Download `topic_tab_border.plugin` from the latest release.
